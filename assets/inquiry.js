@@ -2,6 +2,9 @@
   const form = document.getElementById("maincore-inquiry");
   if (!(form instanceof HTMLFormElement)) return;
 
+  const connection = document.querySelector("[data-inquiry-https]");
+  if (connection && location.protocol === "https:" && window.isSecureContext) connection.hidden = false;
+
   const status = form.querySelector("[data-inquiry-status]");
   const submit = form.querySelector('button[type="submit"]');
   const required = new Map([

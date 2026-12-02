@@ -5,8 +5,8 @@
   const teaserNumber = new URLSearchParams(location.search).get('utm_content');
   if (["01","02","03","04","05","06","07","08","09","10"].includes(teaserNumber)) document.documentElement.dataset.teaser = teaserNumber;
   </script>
-  <link rel="stylesheet" href="assets/article.css">
-  <script src="assets/inquiry.js" defer></script>
+  <link rel="stylesheet" href="assets/article.css?v=registration-preview">
+  <script src="assets/inquiry.js?v=registration-preview" defer></script>
 </head><body>
   <header class="masthead" id="seitenanfang" tabindex="-1">
     <div class="masthead-inner">
@@ -170,6 +170,9 @@
       <figcaption>Symbolbild · Die Mappe nach der Sitzung</figcaption>
     </figure>
   </section>
+  <div class="registration-action">
+    <a class="registration-anchor" href="#anfrage">Zur Registrierungsvorschau <span aria-hidden="true">↓</span></a>
+  </div>
   <details class="story-sources" id="kontext">
     <summary>Hintergrund zum Verweis auf den Bundesetat</summary>
     <p>Ulrike, Nele und die Ratssitzung gehören zur fiktiven Handlung. Die Bundestagsquellen betreffen den Verteidigungsetat. Aus ihnen geht keine Beteiligung von Boris Pistorius oder seinem Ministerium an MainCore AI hervor.</p>
@@ -204,40 +207,54 @@
         <li><a href="https://www.esma.europa.eu/document/warning-use-ai-investing">ESMA · Hinweise zum Einsatz von KI bei der Geldanlage</a></li>
       </ul>
     </details>
+    <div class="registration-action">
+      <a class="registration-anchor" href="#anfrage">Zur Registrierungsvorschau <span aria-hidden="true">↓</span></a>
+    </div>
   </section>
-  <section class="inquiry" id="anfrage" aria-labelledby="inquiry-title">
-    <p class="inquiry-attribution">Anzeige · MainCore AI</p>
-    <h2 id="inquiry-title">Konditionen zu MainCore AI anfragen</h2>
-    <p class="inquiry-intro">Hinterlassen Sie Ihre Kontaktdaten für eine Anfrage zu Handelsregeln, Gebühren und Auszahlung.</p>
-    <form class="inquiry-form" id="maincore-inquiry" method="post" aria-describedby="inquiry-availability">
-      <div class="inquiry-fields">
-        <label class="inquiry-field">
-          <span>Vorname</span>
-          <input type="text" name="given_name" autocomplete="given-name" aria-describedby="given_name-error" required>
-          <span class="inquiry-field-error" id="given_name-error" hidden></span>
-        </label>
-        <label class="inquiry-field">
-          <span>Nachname</span>
-          <input type="text" name="family_name" autocomplete="family-name" aria-describedby="family_name-error" required>
-          <span class="inquiry-field-error" id="family_name-error" hidden></span>
-        </label>
-        <label class="inquiry-field">
-          <span>Telefonnummer</span>
-          <input type="tel" name="phone" autocomplete="tel" aria-describedby="phone-error" required>
-          <span class="inquiry-field-error" id="phone-error" hidden></span>
-        </label>
-        <label class="inquiry-field">
-          <span>E-Mail</span>
-          <input type="email" name="email" autocomplete="email" aria-describedby="email-error" required>
-          <span class="inquiry-field-error" id="email-error" hidden></span>
-        </label>
+  <section class="inquiry" id="anfrage" aria-labelledby="inquiry-title" tabindex="-1">
+    <div class="inquiry-brandbar">
+      <div class="inquiry-brand">
+        <span class="inquiry-mark" aria-hidden="true">MC</span>
+        <span>MainCore AI</span>
       </div>
-      <div class="inquiry-actions">
-        <button type="submit" disabled>Angaben prüfen</button>
-        <p id="inquiry-availability">Formularvorschau. Der Versand ist noch nicht eingerichtet.</p>
-      </div>
-      <p class="inquiry-status" data-inquiry-status role="status"></p>
-    </form>
+      <span class="inquiry-connection" data-inquiry-https hidden>
+        <span class="inquiry-lock" aria-hidden="true"></span> HTTPS-Verbindung
+      </span>
+    </div>
+    <div class="inquiry-body">
+      <p class="inquiry-attribution"><span>Anzeige</span><span class="inquiry-badge">Registrierungsvorschau</span></p>
+      <h2 id="inquiry-title">Registrierung für MainCore AI</h2>
+      <p class="inquiry-intro">Vorschau der Produktanfrage zu Handelsregeln, Gebühren und Auszahlung.</p>
+      <form class="inquiry-form" id="maincore-inquiry" method="post" aria-describedby="inquiry-availability">
+        <div class="inquiry-fields">
+          <label class="inquiry-field">
+            <span>Vorname</span>
+            <input type="text" name="given_name" autocomplete="given-name" aria-describedby="given_name-error" required>
+            <span class="inquiry-field-error" id="given_name-error" hidden></span>
+          </label>
+          <label class="inquiry-field">
+            <span>Nachname</span>
+            <input type="text" name="family_name" autocomplete="family-name" aria-describedby="family_name-error" required>
+            <span class="inquiry-field-error" id="family_name-error" hidden></span>
+          </label>
+          <label class="inquiry-field">
+            <span>Telefonnummer</span>
+            <input type="tel" name="phone" autocomplete="tel" aria-describedby="phone-error" required>
+            <span class="inquiry-field-error" id="phone-error" hidden></span>
+          </label>
+          <label class="inquiry-field">
+            <span>E-Mail</span>
+            <input type="email" name="email" autocomplete="email" aria-describedby="email-error" required>
+            <span class="inquiry-field-error" id="email-error" hidden></span>
+          </label>
+        </div>
+        <div class="inquiry-actions">
+          <button type="submit" disabled>Angaben prüfen</button>
+          <p id="inquiry-availability">Formularvorschau. Der Versand ist noch nicht eingerichtet.</p>
+        </div>
+        <p class="inquiry-status" data-inquiry-status role="status"></p>
+      </form>
+    </div>
   </section>
 </div></div>
   <section class="reading-module" aria-labelledby="selected-heading">
